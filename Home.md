@@ -13,9 +13,10 @@ Welcome to the project wiki!
 
 ## Low Fidelity Prototype
 
-![login](https://user-images.githubusercontent.com/76718710/120113253-d5755a80-c1a3-11eb-9465-972a22c14d9f.png)
+![Desktop - 1](https://user-images.githubusercontent.com/76718710/121341537-f6c80a80-c94a-11eb-8d96-81768b472f81.png)
 
-![register](https://user-images.githubusercontent.com/76718710/120113267-e02fef80-c1a3-11eb-87ee-d0212f11c29d.png)
+![Desktop - 2](https://user-images.githubusercontent.com/76718710/121341552-fa5b9180-c94a-11eb-8b63-254908bb3101.png)
 
-![barang](https://user-images.githubusercontent.com/76718710/120113269-e58d3a00-c1a3-11eb-9d0f-c9408fedaed9.png)
+![Desktop - 3](https://user-images.githubusercontent.com/76718710/121341568-fe87af00-c94a-11eb-89eb-47f0cb588f34.png)
 
+![Desktop - 4](https://user-images.githubusercontent.com/76718710/121341595-03e4f980-c94b-11eb-84a7-d1eef26a1b1e.png)
